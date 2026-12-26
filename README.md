@@ -19,23 +19,23 @@ If auto attack seems to have stopped, check these settings first.
 [Open a new issue](../../issues/new) and copy the template below. Give it a specific title, such as **Indicator stays red after pressing H**.
 
 ```markdown
-### What happened?
+# What happened?
 
-### What did you expect?
+# What did you expect?
 
-### Steps to reproduce
+# Steps to reproduce
 1.
 2.
 3.
 
-### Setup
+# Setup
 - MobAutoClicker version:
 - Minecraft version:
 - Fabric Loader and Fabric API versions:
 - Singleplayer or multiplayer:
 - Other mods that might be relevant:
 
-### Attack settings
+# Attack settings
 - Weapon and remaining durability:
 - Target mob:
 - Cooldown in ticks:
